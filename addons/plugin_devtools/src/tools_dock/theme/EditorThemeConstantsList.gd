@@ -1,7 +1,6 @@
 @tool
-extends EditorThemeExplorerList
+extends "res://addons/plugin_devtools/src/tools_dock/theme/EditorThemeExplorerList.gd"
 
-const EditorThemeExplorerList := preload("EditorThemeExplorerList.gd")
 const COPY_TEXT := 'EditorInterface.get_base_control().theme.get_constant("%s", "%s")'
 
 func _populate() -> void:

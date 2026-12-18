@@ -72,7 +72,7 @@ func set_item_size(new_size: float) -> void:
 
 func filter(text: String) -> void:
 	if text:
-		var matches := H.Search.FuzzySearch.search(text, item_names)
+		var matches := H.Search.FuzzySearch_.search(text, item_names)
 		for child in get_children():
 			child.visible = child.name in matches
 	else:

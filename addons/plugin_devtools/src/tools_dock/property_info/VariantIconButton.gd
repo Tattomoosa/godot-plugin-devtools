@@ -1,7 +1,5 @@
 @tool
-extends EditorIconButton
-
-const EditorIconButton := preload("uid://83yq2e5cupld")
+extends "res://addons/plugin_devtools/src/controls/EditorIconButton.gd"
 
 @export var type : Variant.Type = TYPE_NIL:
 	set(v):
