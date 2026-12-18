@@ -1,7 +1,6 @@
 @tool
-extends EditorThemeExplorerList
+extends "res://addons/plugin_devtools/src/tools_dock/theme/EditorThemeExplorerList.gd"
 
-const EditorThemeExplorerList := preload("uid://dg4oc6ix73l6v")
 const COPY_TEXT := 'EditorInterface.get_editor_theme().get_color("%s", "%s")'
 
 

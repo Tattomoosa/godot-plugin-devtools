@@ -1,7 +1,6 @@
 @tool
-extends BaseEditorDebuggerTree
+extends "res://addons/plugin_devtools/src/tools_dock/editor_debugger/dock/BaseEditorDebuggerTree.gd"
 
-const BaseEditorDebuggerTree := preload("uid://d3ux6mcugmoxt")
 const EditorDebuggerNodeTree := preload("uid://bh0onqu0jxa01")
 const SCENE_TREE_ICON := preload("uid://cqeo30bsy7hen")
 const REF_COUNTED_ICON := preload("uid://bj6lxwqsm1ci7")

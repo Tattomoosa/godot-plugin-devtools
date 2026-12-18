@@ -1,8 +1,7 @@
 @tool
-extends BaseEditorDebuggerTree
+extends "res://addons/plugin_devtools/src/tools_dock/editor_debugger/dock/BaseEditorDebuggerTree.gd"
 
 const H := preload("uid://bn7ppltfkj17y")
-const BaseEditorDebuggerTree := preload("uid://d3ux6mcugmoxt")
 
 signal updated_entries(entries: int, time: int)
 signal signal_button_pressed(node: Node)
@@ -301,7 +300,7 @@ func filter(text: String, root : TreeItem = null, data := PackedStringArray([""]
 		data[0] = item_text
 		var item_matches := false
 		if false: # TODO allow selecting fuzzy search option
-			var matches := H.Search.FuzzySearch.search(text, data)
+			var matches := H.Search.FuzzySearch_.search(text, data)
 			item_matches = item_text in matches
 		else:
 			item_matches = text.to_lower() in item_text.to_lower()

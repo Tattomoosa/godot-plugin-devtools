@@ -104,7 +104,7 @@ func filter(text: String) -> void:
 		_reset_tree()
 		return
 
-	var matches := H.Search.FuzzySearch.search(text, properties)
+	var matches := H.Search.FuzzySearch_.search(text, properties)
 	for child in root.get_children():
 		child.set_collapsed_recursive(true)
 	_filter_recurse(matches, root)
